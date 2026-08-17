@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Android
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/.idea/
+android/*.iml
+android/.kotlin/
+*.hprof
+
+# iOS / Xcode
+ios/build/
+ios/build-sim/
+ios/DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+ios/Frontpage.xcodeproj/project.xcworkspace/xcuserdata/
+ios/Frontpage.xcodeproj/xcuserdata/
+
+# Signing / secrets
+*.p12
+*.mobileprovision
+GoogleService-Info.plist
+google-services.json
